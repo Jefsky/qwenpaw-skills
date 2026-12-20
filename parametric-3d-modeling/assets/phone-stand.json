@@ -1,0 +1,34 @@
+{
+  "name": "phone-stand",
+  "parameters": {
+    "base_w": 80,
+    "base_d": 60,
+    "base_h": 6,
+    "post_w": 12,
+    "post_t": 8,
+    "post_h": 70,
+    "lip_h": 14,
+    "lip_t": 6,
+    "lip_inset": 2
+  },
+  "parts": [
+    {
+      "name": "base",
+      "primitive": "box",
+      "size": ["base_w", "base_d", "base_h"],
+      "translate": [0, 0, "base_h/2"]
+    },
+    {
+      "name": "post",
+      "primitive": "box",
+      "size": ["post_w", "post_t", "post_h"],
+      "translate": [0, "base_d/2-post_t", "base_h+post_h/2"]
+    },
+    {
+      "name": "front-lip",
+      "primitive": "box",
+      "size": ["base_w", "lip_t", "lip_h"],
+      "translate": [0, "-base_d/2+lip_t/2+lip_inset", "base_h+lip_h/2"]
+    }
+  ]
+}

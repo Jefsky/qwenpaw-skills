@@ -1,0 +1,92 @@
+{
+  "question": "A tennis ball is dropped from a height of 1.0 m. How fast does it hit the floor, and does air resistance matter?",
+  "context": "Worked example of an evidence ledger. Every number can be recomputed from the formula named in the source column.",
+  "sub_questions": [
+    {"id": "SQ1", "text": "What is the impact speed in a vacuum (ideal free fall)?", "status": "answered"},
+    {"id": "SQ2", "text": "How much does air drag change the impact speed of a tennis ball over 1.0 m?", "status": "answered"},
+    {"id": "SQ3", "text": "Does the same drag correction hold for a much lighter ball, such as a table-tennis ball?", "status": "open"}
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "statement": "In a vacuum the ball hits the floor at about 4.4 m/s.",
+      "prediction": "v = sqrt(2 g h) = 4.43 m/s for g = 9.81 m/s^2 and h = 1.0 m",
+      "falsified_by": "a vacuum drop with a measured impact speed more than 2% away from 4.43 m/s",
+      "status": "supported"
+    },
+    {
+      "id": "H2",
+      "statement": "For a tennis ball dropped from 1.0 m, air resistance slows the impact by less than 5%.",
+      "prediction": "drag work of a few percent of m g h and an impact speed of about 4.35-4.40 m/s",
+      "falsified_by": "a measured impact speed at least 5% below the vacuum value, below 4.21 m/s",
+      "status": "supported"
+    },
+    {
+      "id": "H3",
+      "statement": "Air resistance is negligible for any ball dropped from 1.0 m.",
+      "prediction": "all balls land at about 4.4 m/s regardless of mass and size",
+      "falsified_by": "a light ball whose impact speed differs clearly from the vacuum prediction",
+      "status": "testing"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1", "sub_question": "SQ1", "target": "H1", "stance": "supports", "strength": "strong",
+      "type": "calculation", "source": "Kinematics: v^2 = u^2 + 2 g h with g = 9.81 m/s^2, h = 1.0 m",
+      "summary": "Ideal free fall gives an impact speed of 4.43 m/s.", "value": "4.43 m/s"
+    },
+    {
+      "id": "E2", "sub_question": "SQ2", "target": "H2", "stance": "supports", "strength": "moderate",
+      "type": "calculation",
+      "source": "Drag work estimate: F_d = 0.5 rho Cd A v^2 with rho = 1.2 kg/m^3, Cd = 0.5, A = 0.00353 m^2, m = 0.057 kg",
+      "summary": "Drag work over the 1.0 m fall is about 0.010 J against 0.559 J of potential energy (1.9%); the exact drag solution gives about 4.39 m/s, 1% below the vacuum value.",
+      "value": "4.39 m/s"
+    },
+    {
+      "id": "E3", "sub_question": "SQ2", "target": "H2", "stance": "supports", "strength": "moderate",
+      "type": "literature",
+      "source": "Terminal-velocity formula v_t = sqrt(2 m g / (rho Cd A)) for a tennis ball (m = 57 g, diameter 67 mm)",
+      "summary": "Terminal speed is about 23 m/s, roughly five times the 1.0 m impact speed, so the drag correction over 1.0 m stays small.",
+      "value": "about 23 m/s"
+    },
+    {
+      "id": "E4", "sub_question": "SQ2", "target": "H2", "stance": "supports", "strength": "weak",
+      "type": "observation",
+      "source": "Single phone slow-motion recording of one drop (240 fps, frame timing +/- 0.03 s)",
+      "summary": "Measured impact speed 4.3 +/- 0.1 m/s, consistent with the calculation but limited by timing precision."
+    },
+    {
+      "id": "E5", "sub_question": "SQ3", "target": "H3", "stance": "refutes", "strength": "moderate",
+      "type": "calculation",
+      "source": "Same drag model with a table-tennis ball: m = 2.7 g, diameter 40 mm, Cd = 0.4",
+      "summary": "Terminal speed falls to about 9 m/s; the exact drag solution gives an impact speed of about 4.19 m/s, over 5% below the vacuum value.",
+      "value": "4.19 m/s"
+    }
+  ],
+  "revisions": [
+    {
+      "id": "R1", "trigger": "initial",
+      "change": "Planned to record the drop with a phone camera before computing the drag correction.",
+      "reason": "A quick observation first shows whether the effect is visible at this height at all."
+    },
+    {
+      "id": "R2", "trigger": "E5",
+      "change": "Dropped the general claim that drag is negligible for any ball, restricted H2 to a tennis ball and added SQ3 on light balls.",
+      "reason": "The drag calculation for a table-tennis ball contradicts the general claim."
+    }
+  ],
+  "uncertainties": [
+    {
+      "id": "U1",
+      "text": "Frame timing of the phone video (+/- 0.03 s) is coarser than the predicted 1% speed difference.",
+      "kind": "measurement", "impact": "medium",
+      "how_to_reduce": "Use a higher frame rate or a light gate to time the last 20 cm of the fall."
+    },
+    {
+      "id": "U2",
+      "text": "Drag coefficient Cd = 0.5 is an assumption; it depends on seam orientation and any spin.",
+      "kind": "model", "impact": "low",
+      "how_to_reduce": "Repeat with Cd from 0.4 to 0.6 and check that the conclusion (under 5%) does not change."
+    }
+  ]
+}

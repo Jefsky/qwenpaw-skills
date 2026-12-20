@@ -1,0 +1,64 @@
+{
+  "company": "Northwind Retail (fictional)",
+  "currency": "USD",
+  "units": "millions",
+  "source": "fictional figures for demonstration; not a real company or filing",
+  "periods": [
+    {
+      "label": "FY2022",
+      "revenue": 1000,
+      "cost_of_revenue": 600,
+      "operating_income": 130,
+      "net_profit": 95,
+      "operating_cash_flow": 120,
+      "capex": 35,
+      "receivables": 110,
+      "inventory": 140,
+      "payables": 90,
+      "total_assets": 820,
+      "total_equity": 420
+    },
+    {
+      "label": "FY2023",
+      "revenue": 1150,
+      "cost_of_revenue": 700,
+      "operating_income": 150,
+      "net_profit": 108,
+      "operating_cash_flow": 125,
+      "capex": 45,
+      "receivables": 150,
+      "inventory": 175,
+      "payables": 100,
+      "total_assets": 930,
+      "total_equity": 480
+    },
+    {
+      "label": "FY2024",
+      "revenue": 1320,
+      "cost_of_revenue": 815,
+      "operating_income": 170,
+      "net_profit": 126,
+      "operating_cash_flow": 110,
+      "capex": 60,
+      "receivables": 205,
+      "inventory": 230,
+      "payables": 112,
+      "total_assets": 1080,
+      "total_equity": 545
+    },
+    {
+      "label": "FY2025",
+      "revenue": 1500,
+      "cost_of_revenue": 945,
+      "operating_income": 185,
+      "net_profit": 148,
+      "operating_cash_flow": 30,
+      "capex": 75,
+      "receivables": 270,
+      "inventory": 300,
+      "payables": 125,
+      "total_assets": 1250,
+      "total_equity": 620
+    }
+  ]
+}
