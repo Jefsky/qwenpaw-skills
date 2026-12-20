@@ -1,5 +1,5 @@
 ---
-name: qwenpaw-plugin-scaffold
+name: qwenpaw-plugin-builder
 description: Turn a natural-language idea into an installable QwenPaw 2.x tool plugin with a manifest, host wrapper, pure core, tests, zip builder and official runtime verification. Use when asked to build, scaffold, generate, package, or verify a QwenPaw plugin, or when a developer describes a capability QwenPaw agents should call as a plugin tool.
 license: Apache-2.0
 ---

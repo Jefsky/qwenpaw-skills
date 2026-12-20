@@ -6,7 +6,7 @@ A collection of self-contained Agent Skills for QwenPaw / Qoder and other agents
 
 | Skill | What it does | Script |
 | --- | --- | --- |
-| [qwenpaw-plugin-scaffold](./qwenpaw-plugin-scaffold/SKILL.md) | Scaffold a working QwenPaw 2.x tool plugin from a short brief: manifest, tool wrapper, stdlib core, tests, zip builder and dist verifier. | `scaffold.py` |
+| [qwenpaw-plugin-builder](./qwenpaw-plugin-builder/SKILL.md) | Scaffold a working QwenPaw 2.x tool plugin from a short brief: manifest, tool wrapper, stdlib core, tests, zip builder and dist verifier. | `scaffold.py` |
 | [parametric-3d-modeling](./parametric-3d-modeling/SKILL.md) | Turn a JSON parameter spec (named parameters, arithmetic expressions, box / cylinder / sphere / cone parts) into an ASCII or binary STL or an OBJ mesh; change one parameter with `--set` and regenerate. | `params2mesh.py` |
 | [paper-figures](./paper-figures/SKILL.md) | Generate editable SVG figures for papers from a JSON spec: bar, grouped bar, line, scatter and flow diagrams, with colour-blind-safe palette and consistent typography. | `make_figure.py` |
 | [frontend-refinement](./frontend-refinement/SKILL.md) | Audit a single HTML page for generic copy, weak semantics, missing accessible names, layout and interaction risks, then guide a tailored redesign against the intended audience. | `audit_page.py` |
@@ -50,7 +50,7 @@ python -m unittest scripts.test_gradebook -v
 | urban-spatial-analysis | 24 |
 | scientific-problem-solving | 15 |
 
-`qwenpaw-plugin-scaffold` is verified by generating a demo plugin and running its generated tests and the official QwenPaw plugin checker.
+`qwenpaw-plugin-builder` is verified by generating a demo plugin and running its generated tests and the official QwenPaw plugin checker.
 
 ## License
 
