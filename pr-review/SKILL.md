@@ -1,6 +1,6 @@
 ---
 name: pr-review
-description: Review a GitHub pull request or patch in context: summarize the diff, flag risky additions such as injection, hardcoded secrets, skipped tests and swallowed errors, and write findings that state where the issue is, what triggers it and what it affects. Use when asked to review a PR, GitHub pull request, patch or diff, or to check code changes for functional, security, regression or test-coverage risks before merge.
+description: "Review a GitHub pull request or patch in context: summarize the diff, flag risky additions such as injection, hardcoded secrets, skipped tests and swallowed errors, and write findings that state where the issue is, what triggers it and what it affects. Use when asked to review a PR, GitHub pull request, patch or diff, or to check code changes for functional, security, regression or test-coverage risks before merge."
 license: Apache-2.0
 ---
 

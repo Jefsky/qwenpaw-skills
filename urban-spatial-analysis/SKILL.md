@@ -1,6 +1,6 @@
 ---
 name: urban-spatial-analysis
-description: Assess public facility coverage, access gaps and candidate sites from latitude/longitude point data: distances to the nearest facility, coverage shares at distance thresholds, underserved areas, a ranked shortlist of new sites, plus a report, an SVG map and GeoJSON. Use when asked to analyze public facility coverage or transport accessibility, find underserved areas, shortlist sites for a new school, clinic, park or station, or work with maps, OpenStreetMap or geospatial data for urban planning.
+description: "Assess public facility coverage, access gaps and candidate sites from latitude/longitude point data: distances to the nearest facility, coverage shares at distance thresholds, underserved areas, a ranked shortlist of new sites, plus a report, an SVG map and GeoJSON. Use when asked to analyze public facility coverage or transport accessibility, find underserved areas, shortlist sites for a new school, clinic, park or station, or work with maps, OpenStreetMap or geospatial data for urban planning."
 license: Apache-2.0
 ---
 
